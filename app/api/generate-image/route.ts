@@ -32,7 +32,7 @@ export async function POST(request: NextRequest) {
         "X-Title": "Nano Banana Image Generator",
       },
       body: JSON.stringify({
-        model: "google/gemini-2.5-flash-image-preview:free",
+        model: "google/gemini-2.5-flash-image-preview",
         messages: [
           {
             role: "user",
